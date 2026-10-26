@@ -1,0 +1,40 @@
+app:
+  name: "IndustrialSight AI"
+  mode: "dry_run"
+  log_level: "INFO"
+  host: "127.0.0.1"
+  port: 8000
+
+camera:
+  source: "file"
+  device_index: 0
+  width: 640
+  height: 480
+  frame_timeout_ms: 1500
+  stale_threshold_s: 2.0
+  blur_threshold: 100.0
+
+vision:
+  model_type: "anomaly_detector"
+  model_path: "models/baseline_autoencoder.pt"
+  model_version: "local-baseline-v1"
+  input_width: 256
+  input_height: 256
+  device: "cpu"
+
+decision:
+  accept_below: 0.35
+  reject_above: 0.70
+  intermediate_action: "REVIEW"
+
+control:
+  adapter: "simulator"
+  physical_actuation_enabled: false
+  command_timeout_s: 2.0
+  verification_timeout_s: 2.0
+  max_safe_retries: 0
+
+storage:
+  sqlite_path: "data/industrial_sight.db"
+  retain_images: false
+  export_dir: "data/exports"

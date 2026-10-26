@@ -1,0 +1,86 @@
+{
+  "experiment_id": "eval-run-1793007797",
+  "timestamp": "2026-10-26T09:43:17Z",
+  "dataset": {
+    "name": "Synthetic Machined Bearing Benchmark v1.0",
+    "normal_samples": 25,
+    "defect_samples": 25,
+    "total_samples": 50
+  },
+  "model": {
+    "name": "IndustrialConvAutoencoder",
+    "version": "v1.0-baseline",
+    "checksum": "eac0ac07e6a6026446c44dc971c44fb524670638d0258247d94ee3eb8c999642",
+    "is_mock": false
+  },
+  "thresholds": {
+    "accept_below": 0.35,
+    "reject_above": 0.7
+  },
+  "ai_metrics": {
+    "total_samples": 50,
+    "normal_samples": 25,
+    "defect_samples": 25,
+    "confusion_matrix": {
+      "true_negatives": 0,
+      "false_positives": 25,
+      "false_negatives": 0,
+      "true_positives": 25
+    },
+    "precision": 0.5,
+    "recall_sensitivity": 1.0,
+    "false_negative_rate": 0.0,
+    "false_reject_rate": 1.0,
+    "f1_score": 0.6667
+  },
+  "latency_percentiles_ms": {
+    "capture": {
+      "p50": 34.99,
+      "p95": 40.1,
+      "p99": 40.77,
+      "mean": 34.52,
+      "min": 24.81,
+      "max": 40.87
+    },
+    "preprocess": {
+      "p50": 1.24,
+      "p95": 1.42,
+      "p99": 1.73,
+      "mean": 1.23,
+      "min": 0.96,
+      "max": 1.9
+    },
+    "inference": {
+      "p50": 27.73,
+      "p95": 50.73,
+      "p99": 60.07,
+      "mean": 30.4,
+      "min": 23.47,
+      "max": 66.14
+    },
+    "decision": {
+      "p50": 0.02,
+      "p95": 0.04,
+      "p99": 0.12,
+      "mean": 0.03,
+      "min": 0.02,
+      "max": 0.18
+    },
+    "total": {
+      "p50": 65.28,
+      "p95": 92.02,
+      "p99": 99.09,
+      "mean": 66.89,
+      "min": 54.23,
+      "max": 103.0
+    }
+  },
+  "throughput_inspections_per_min": 680.34,
+  "simulation_action_success_rate": 1.0,
+  "hardware_environment": {
+    "cpu_cores": 6,
+    "cpu_threads": 12,
+    "ram_total_gb": 15.34,
+    "device": "cpu"
+  }
+}

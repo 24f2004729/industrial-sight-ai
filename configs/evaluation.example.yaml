@@ -1,0 +1,14 @@
+evaluation:
+  dataset_dir: "data/evaluation_dataset"
+  model_path: "models/baseline_autoencoder.pt"
+  model_type: "anomaly_detector"
+  batch_size: 16
+  warmup_samples: 5
+  export_report_path: "docs/experiments_eval_run.json"
+thresholds:
+  accept_below: 0.35
+  reject_above: 0.70
+targets:
+  defect_recall_target: 0.90
+  false_reject_rate_target: 0.05
+  p95_latency_ms_target: 250.0
