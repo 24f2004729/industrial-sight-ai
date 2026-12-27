@@ -20,5 +20,8 @@ jobs:
       - name: Install CPU dependencies
         run: |
           pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements.txt
+          pip install httpx2
       - name: Run tests
-        run: pytest -q
+        env:
+          PYTHONPATH: .
+        run: python -m pytest -q
